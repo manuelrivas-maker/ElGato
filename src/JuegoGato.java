@@ -2,7 +2,7 @@ import processing.core.PApplet;
 
 public class JuegoGato extends PApplet {
 
-    // BLOQUE 1: CONFIGURACIÓN Y VARIABLES GLOBALES (Manuel Alejandro Rivas Perdomo)
+    // BLOQUE 1: CONFIGURACIÓN Y VARIABLES GLOBALES
 
     int[][] tablero = new int[3][3];
     int turnoActual = 1;
@@ -14,7 +14,7 @@ public class JuegoGato extends PApplet {
 
     @Override
     public void settings() {
-        size(600, 600);
+        size(600, 660);
     }
 
     @Override
@@ -23,6 +23,56 @@ public class JuegoGato extends PApplet {
         for (int i = 0; i < 3; i++) {
             for (int j = 0; j < 3; j++) {
                 tablero[i][j] = 0;
+            }
+        }
+    }
+    
+    // BLOQUE 2: INTERFAZ GRÁFICA
+    @Override
+    public void draw() {
+        background(196, 220, 255);
+
+        // Barra superior de turno
+        fill(40, 50, 70);
+        noStroke();
+        rect(0, 0, 600, 60);
+
+        textAlign(CENTER, CENTER);
+        textSize(24);
+        if (turnoActual == 1) {
+            fill(255, 100, 100); // Rojo para X
+            text("Turno del Jugador: X", 300, 30);
+        } else {
+            fill(100, 180, 255); // Azul para O
+            text("Turno del Jugador: O", 300, 30);
+        }
+
+        stroke(50);
+        strokeWeight(4);
+        line(200, 60, 200, 660);
+        line(400, 60, 400, 660);
+        line(0, 260, 600, 260);
+        line(0, 460, 600, 460);
+
+        // Dibujar fichas (X y O) leyendo la matriz
+        for (int fila = 0; fila < 3; fila++) {
+            for (int col = 0; col < 3; col++) {
+                int centroX = col * tamanoCelda + 100;
+                int centroY = fila * tamanoCelda + 160; 
+
+                if (tablero[fila][col] == 1) {
+                    // Dibujar X
+                    stroke(220, 50, 50);
+                    strokeWeight(8);
+                    line(centroX - 50, centroY - 50, centroX + 50, centroY + 50);
+                    line(centroX + 50, centroY - 50, centroX - 50, centroY + 50);
+                } else if (tablero[fila][col] == 2) {
+                    // Dibujar O
+                    noFill();
+                    stroke(50, 100, 220);
+                    strokeWeight(8);
+                    ellipse(centroX, centroY, 110, 110);
+                }
             }
         }
     }
