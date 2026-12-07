@@ -5,7 +5,7 @@ Proyecto desarrollado en Java utilizando la librería "core" de **Processing** d
 ## Arquitectura por Bloques
 
 * **Bloque 1 — Configuración y Variables Globales** *(Manuel Alejandro Rivas Perdomo)*: Inicialización de la ventana (`600x600`), matriz del tablero y variables de estado.
-* **Bloque 2 — Interfaz Gráfica** *(Ana Camila Camacho Lopez)*: Renderizado de la cuadrícula y representación visual de las fichas (`X` y `O`) leyendo la matriz.
+* **Bloque 2 — Interfaz Gráfica** *(Manuel Alejandro Rivas Perdomo)*: Renderizado de la cuadrícula y representación visual de las fichas (`X` y `O`) leyendo la matriz.
 
 ## Estructura del proyecto
 
