@@ -100,6 +100,7 @@ public class JuegoGato extends PApplet {
             text("Haz clic en cualquier lugar para reiniciar", 300, 395);
         }
     }
+    //BLOQUE 3: INTERACCION Y SELECCION DE CASILLA
     @Override
     public void mousePressed() {
         if (juegoTerminado) {
@@ -120,4 +121,29 @@ public class JuegoGato extends PApplet {
             }
         }
     }
+    // BLOQUE 4: CONTROL DE TURNOS Y FLUJO
+    public void reiniciarJuego() {
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                tablero[i][j] = 0;
+            }
+        }
+        turnoActual = 1;
+        ganador = 0;
+        juegoTerminado = false;
+    }
+
+    public void procesarTurno(int fila, int col) {
+        tablero[fila][col] = turnoActual;
+        verificarEstadoJuego();
+
+        if (!juegoTerminado) {
+            if (turnoActual == 1) {
+                turnoActual = 2;
+            } else {
+                turnoActual = 1;
+            }
+        }
+    }
+
 }
