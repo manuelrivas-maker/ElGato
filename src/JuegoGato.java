@@ -100,7 +100,7 @@ public class JuegoGato extends PApplet {
             text("Haz clic en cualquier lugar para reiniciar", 300, 395);
         }
     }
-    
+    @Override
     public void mousePressed() {
         if (juegoTerminado) {
             reiniciarJuego();
