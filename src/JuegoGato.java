@@ -100,4 +100,24 @@ public class JuegoGato extends PApplet {
             text("Haz clic en cualquier lugar para reiniciar", 300, 395);
         }
     }
+    @Override
+    public void mousePressed() {
+        if (juegoTerminado) {
+            reiniciarJuego();
+            return;
+        }
+
+        if (mouseY < 60) {
+            return;
+        }
+
+        int col = mouseX / tamanoCelda;
+        int fila = (mouseY - 60) / tamanoCelda;
+
+        if (fila >= 0 && fila < 3 && col >= 0 && col < 3) {
+            if (tablero[fila][col] == 0) {
+                procesarTurno(fila, col);
+            }
+        }
+    }
 }

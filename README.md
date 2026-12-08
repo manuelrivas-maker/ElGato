@@ -6,7 +6,7 @@ Proyecto desarrollado en Java utilizando la librería "core" de **Processing** d
 
 * **Bloque 1 — Configuración y Variables Globales** *(Manuel Alejandro Rivas Perdomo)*: Inicialización de la ventana (`600x600`), matriz del tablero y variables de estado.
 * **Bloque 2 — Interfaz Gráfica** *(Manuel Alejandro Rivas Perdomo)*: Renderizado de la cuadrícula y representación visual de las fichas (`X` y `O`) leyendo la matriz.
-
+* **Bloque 3 - Interaccion y seleccioón de casillas** *(Ana Camila Camacho López)*: Capturar acciones del usuario mediante el método mousePressed(), que detecta cuando se hace clic dentro de la ventana de juego.
 ## Estructura del proyecto
 
 * `src/JuegoGato.java` : Código fuente principal estructurado por bloques.
