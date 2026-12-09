@@ -8,6 +8,7 @@ Proyecto desarrollado en Java utilizando la librería "core" de **Processing** d
 * **Bloque 2 — Interfaz Gráfica** *(Manuel Alejandro Rivas Perdomo)*: Renderizado de la cuadrícula y representación visual de las fichas (`X` y `O`) leyendo la matriz.
 * **Bloque 3 - Interaccion y seleccioón de casillas** *(Ana Camila Camacho López)*: Capturar acciones del usuario mediante el método mousePressed(), que detecta cuando se hace clic dentro de la ventana de juego.
 * **Bloque 4 - Control de turnos y flujo** *(Sergio antonio Gonzales Mascorro)*: Gestion de la logica de cambios de turno entre jugadores (procesarTurno()) y restablecimiento del tablero y variables de estado para iniciar una nueva partida (reiniciarJuego()).
+* **Bloque 5 - Validación de victoria** *(Cesar Gabriel Martínez López)*: Desarrollo de la lógica encargada de comprobar combinaciones ganadoras del juego mediante la revisión de filas, columnas y diagonales del tablero. Identifica cuando el jugador X o el jugador O consigue tres marcas iguales en lineas y actualiza las variables (GANADOR) y (juegoTerminado) para finalizar la partida.  
 ## Estructura del proyecto
 
 * `src/JuegoGato.java` : Código fuente principal estructurado por bloques.
