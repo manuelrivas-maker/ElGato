@@ -119,5 +119,14 @@ public class JuegoGato extends PApplet {
                 procesarTurno(fila, col);
             }
         }
+        public void verificarEstadojuego() {
+            for (int i = 0; i < 3; i++) {
+                if (tablero[i][0] != 0 && tablero[i][0]== tablero[i][1] && tablero[i][1] == tablero[i][2]) {
+                    ganador = tablero[i][0];
+                    juegoTerminado = true;
+                    return; 
+                }
+            }
+        }
     }
 }
